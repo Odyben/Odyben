@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220">
+<defs>
+  <linearGradient id="t" gradientUnits="userSpaceOnUse" x1="0" x2="600" spreadMethod="repeat">
+    <stop offset="0" stop-color="#58a6ff"/><stop offset=".5" stop-color="#bc8cff"/><stop offset="1" stop-color="#58a6ff"/>
+    <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="600 0" dur="5s" repeatCount="indefinite"/>
+  </linearGradient>
+</defs>
+<style>
+  .fade { animation: f 3s ease-in-out infinite alternate; }
+  @keyframes f { from { opacity: .55; } to { opacity: 1; } }
+</style>
+<text class="fade" x="600.0" y="56" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="4" fill="url(#t)">THANKS FOR VISITING</text>
+<text x="600.0" y="86" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="14" letter-spacing="3" fill="#8b949e">let's build something cool together</text>
+<path d="M0 120 Q100 102 200 120 T400 120 Q500 102 600 120 T800 120 Q900 102 1000 120 T1200 120 Q1300 102 1400 120 T1600 120 Q1700 102 1800 120 T2000 120 Q2100 102 2200 120 T2400 120 Q2500 102 2600 120 T2800 120 V220 H0Z" fill="#58a6ff" fill-opacity="0.25"><animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="9s" repeatCount="indefinite"/></path><path d="M0 140 Q150 118 300 140 T600 140 Q750 118 900 140 T1200 140 Q1350 118 1500 140 T1800 140 Q1950 118 2100 140 T2400 140 Q2550 118 2700 140 T3000 140 V220 H0Z" fill="#bc8cff" fill-opacity="0.22"><animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="13s" repeatCount="indefinite"/></path><path d="M0 160 Q75 146 150 160 T300 160 Q375 146 450 160 T600 160 Q675 146 750 160 T900 160 Q975 146 1050 160 T1200 160 Q1275 146 1350 160 T1500 160 Q1575 146 1650 160 T1800 160 Q1875 146 1950 160 T2100 160 Q2175 146 2250 160 T2400 160 Q2475 146 2550 160 T2700 160 V220 H0Z" fill="#1f6feb" fill-opacity="0.55"><animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="7s" repeatCount="indefinite"/></path><path d="M0 180 Q125 170 250 180 T500 180 Q625 170 750 180 T1000 180 Q1125 170 1250 180 T1500 180 Q1625 170 1750 180 T2000 180 Q2125 170 2250 180 T2500 180 Q2625 170 2750 180 T3000 180 V220 H0Z" fill="#0b1f44" fill-opacity="1"><animateTransform attributeName="transform" type="translate" from="0 0" to="-1500 0" dur="11s" repeatCount="indefinite"/></path>
+</svg>
